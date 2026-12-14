@@ -30,3 +30,8 @@ Content/Collections/
 *.bak
 Thumbs.db
 .DS_Store
+
+# Raw source files that some Fab packs ship inside Content (not used by the game)
+Content/LowerSector_Mod/**/*.tga
+Content/LowerSector_Mod/**/*.fbx
+Content/LowerSector_Mod/**/*.png

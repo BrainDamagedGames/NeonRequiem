@@ -1,0 +1,32 @@
+# Unreal Engine - Neon Requiem
+# Generated / local-only folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Build/
+.vs/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Saved: keep only the build scripts
+Saved/*
+!Saved/NRBuild/
+Saved/NRBuild/*
+!Saved/NRBuild/*.py
+!Saved/NRBuild/*.dsl
+
+# Art source files (Tripo .blend / FBX / textures) are kept out of the repo
+ArtSource/
+
+# Per-user content and editor clutter
+Content/Developers/
+Content/Collections/
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

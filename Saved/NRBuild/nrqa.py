@@ -173,7 +173,7 @@ def check_shafts():
     for hn,(x0,x1,y0,y1,z0,z1) in holes.items():
         for a in E.get_all_level_actors():
             l=a.get_actor_label()
-            if l.startswith(('MINT_L3_HoleMark_','STORY_','MARK_','CAM_')): continue
+            if l.startswith(('MINT_L3_HoleMark_','STORY_','MARK_','CAM_','MFAC_Hatch')): continue  # MFAC_Hatch is the open frame around the roof hatch
             if isinstance(a,(unreal.PointLight,unreal.SpotLight,unreal.RectLight)):
                 p=a.get_actor_location()
                 if x0<p.x<x1 and y0<p.y<y1 and z0<p.z<z1+500: bad.append((l,'light over shaft '+hn))

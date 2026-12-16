@@ -8,6 +8,7 @@ def setup(w):
         c.set_actor_hidden_in_game(False)
         c.get_component_by_class(unreal.CharacterMovementComponent).set_movement_mode(unreal.MovementMode.MOVE_NONE)
         c.set_actor_location_and_rotation(unreal.Vector(1700+i*200,-2900,-510),unreal.Rotator(roll=0,pitch=0,yaw=-90),False,True)
+        c.call_method('Aim At',(p,))
         c.call_method('Show Pistol',(True,))
         c.call_method('Play Pose',(anim,True))
     return [c.get_actor_label() for c in crew]

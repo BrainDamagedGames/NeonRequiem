@@ -179,7 +179,7 @@ def check_shafts():
                 if x0<p.x<x1 and y0<p.y<y1 and z0<p.z<z1+500: bad.append((l,'light over shaft '+hn))
             elif isinstance(a,unreal.StaticMeshActor):
                 o,e=a.get_actor_bounds(False)
-                if max(e.x,e.y)>1500: continue
+                if min(e.x,e.y)>1500: continue
                 if o.x+e.x>x0+5 and o.x-e.x<x1-5 and o.y+e.y>y0+5 and o.y-e.y<y1-5 and o.z+e.z>z0+5 and o.z-e.z<z1+400:
                     bad.append((l,'object over shaft '+hn))
     return bad

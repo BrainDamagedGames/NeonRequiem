@@ -21,8 +21,8 @@ def post():
         n=str(a.package_name)
         if '/MI_WI_Hair' not in n: continue
         mi=unreal.load_asset(n)
-        for k,v in (('hairMelanin',1.0),('hairRedness',0.0),('Ombre',1.0),('OmbreShift',0.4),('OmbreContrast',0.7),('OmbreIntensity',1.0),('OmbreMelanin',0.0),('OmbreRedness',0.0)): mel.set_material_instance_scalar_parameter_value(mi,k,v)
-        mel.set_material_instance_vector_parameter_value(mi,'OmbrehairDye',C(0.22,0.0,0.75,1))
+        for k,v in (('hairMelanin',1.0),('hairRedness',0.0),('Ombre',1.0),('OmbreShift',0.55),('OmbreContrast',0.8),('OmbreIntensity',0.85),('OmbreMelanin',0.0),('OmbreRedness',0.0)): mel.set_material_instance_scalar_parameter_value(mi,k,v)
+        mel.set_material_instance_vector_parameter_value(mi,'OmbrehairDye',C(0.2,0.0,0.65,1))
         mel.update_material_instance(mi)
     unreal.EditorLoadingAndSavingUtils.save_dirty_packages(True,True)
 

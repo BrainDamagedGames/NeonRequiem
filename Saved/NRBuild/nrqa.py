@@ -14,7 +14,8 @@ def props():
     out=[]
     for a in E.get_all_level_actors():
         l=a.get_actor_label()
-        if isinstance(a,unreal.StaticMeshActor) and l.startswith(PROP_PRE) and not any(s in l for s in NOT_PROP):
+        # held items (attached to a character or another actor) move with their holder: not floor props
+        if isinstance(a,unreal.StaticMeshActor) and l.startswith(PROP_PRE) and not any(s in l for s in NOT_PROP) and not a.get_attach_parent_actor():
             out.append(a)
     return out
 def check_floating(tol=3):

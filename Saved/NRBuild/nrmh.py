@@ -7,6 +7,7 @@ CFG={
  'Brandt':('Walter','WI_Hair_S_SweptUp',0.25,0.0,True),
  'Haas':('Bruce',None,0.6,0.1,True),
  'Quell':('Jelena','WI_Hair_S_PulledBack',0.85,0.05,True),
+ 'Doc':('Etta','WI_Hair_S_LowPonytail',0.12,0.0,False),
  'MintGuard':('Mateo','WI_Hair_S_BuzzCut',0.8,0.1,False),
 }
 SYM=True

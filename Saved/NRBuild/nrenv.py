@@ -9,7 +9,8 @@ PAL={
  'MI_EN_Rubber':((0.02,0.02,0.022),0.0,0.85,(0,0,0),0),'MI_EN_Panel':((0.1,0.105,0.12),0.6,0.5,(0,0,0),0),
  'MI_EN_Plant':((0.05,0.2,0.07),0.0,0.7,(0,0,0),0),'MI_EN_Fabric':((0.09,0.07,0.1),0.0,0.9,(0,0,0),0),
  'MI_EN_Rust':((0.3,0.13,0.06),0.5,0.7,(0,0,0),0),'MI_EN_Hazard':((0.75,0.55,0.02),0.2,0.5,(0,0,0),0),
- 'MI_EN_Wood':((0.22,0.13,0.07),0.0,0.7,(0,0,0),0),'MI_EN_Holo':((0.1,0.6,0.8),0.0,0.2,(0.2,0.85,1.0),4.0)}
+ 'MI_EN_Wood':((0.22,0.13,0.07),0.0,0.7,(0,0,0),0),'MI_EN_Holo':((0.1,0.6,0.8),0.0,0.2,(0.2,0.85,1.0),4.0),
+ 'MI_EN_TowerGlass':((0.012,0.014,0.02),0.6,0.08,(0,0,0),0),'MI_EN_GlowViolet':((0.3,0.1,0.6),0.0,0.3,(0.55,0.2,1.0),7.0),'MI_EN_AdScreen':((0.4,0.05,0.4),0.0,0.25,(1.0,0.25,0.85),5.0)}
 def ensure_palette():
     mel=unreal.MaterialEditingLibrary; at=unreal.AssetToolsHelpers.get_asset_tools(); master=unreal.load_asset('/Game/NeonRequiem/Materials/M_NR_SimplePBR')
     for n,(bc,me,ro,em,es) in PAL.items():

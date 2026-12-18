@@ -10,6 +10,19 @@ CFG={
  'Doc':('Etta','WI_Hair_S_LowPonytail',0.12,0.0,False),
  'Teo':('Jorge','WI_Hair_S_Messy',0.9,0.05,False),
  'MintGuard':('Mateo','WI_Hair_S_BuzzCut',0.8,0.1,False),
+ 'Lark':('Celeste','WI_Hair_S_PulledBack',0.15,0.3,False),
+ 'PitBrawler':('Omari',None,0.9,0.0,False),
+ 'PitBlade':('Trey','WI_Hair_S_Messy',0.85,0.05,False),
+ 'PitCyborg':('Kelvin','WI_Hair_S_BuzzCut',0.7,0.1,False),
+ 'PitRookie':('Bo','WI_Hair_S_Messy',0.3,0.2,False),
+ 'PitDirty':('Lorenzo','WI_Hair_S_SlickBack',0.85,0.05,False),
+ 'PitChampion':('Orlando',None,0.8,0.05,False),
+ 'Crowd1':('Zuri','WI_Hair_S_PulledBack',0.95,0.0,False),
+ 'Crowd2':('Isaiah','WI_Hair_S_Messy',0.9,0.05,False),
+ 'Crowd3':('Lani','WI_Hair_M_SideSweptFringe',0.5,0.6,False),
+ 'Crowd4':('Dominic','WI_Hair_S_SlickBack',0.7,0.1,False),
+ 'Crowd5':('Mikel',None,0.6,0.1,False),
+ 'Crowd6':('Asha','WI_Hair_S_LowPonytail',0.95,0.0,False),
 }
 SYM=True
 NOLM={'Vesper'}

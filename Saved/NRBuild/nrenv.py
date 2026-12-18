@@ -67,3 +67,5 @@ def swap(mapping,folder):
                 a.modify(); c.modify(); c.set_static_mesh(new); c.set_editor_property('override_materials',[])
                 done[sm.get_name()]=done.get(sm.get_name(),0)+1
     return done
+
+PAL.update({'MI_EN_WetConcrete': ((0.16, 0.16, 0.17), 0.0, 0.25, (0, 0, 0), 0.0), 'MI_EN_Grime': ((0.05, 0.06, 0.05), 0.0, 0.15, (0, 0, 0), 0.0), 'MI_EN_GlowRed': ((0.2, 0.0, 0.0), 0.0, 0.4, (1.0, 0.05, 0.05), 25.0)})

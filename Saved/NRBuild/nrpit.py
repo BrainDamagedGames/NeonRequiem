@@ -17,7 +17,9 @@ def set_look(bp,mh):
     a,cls=assets(mh); meshh=None
     if 'SKM_MH_%s_BodyMesh'%mh not in a: return None
     for h in sds.k2_gather_subobject_data_for_blueprint(bp):
-        o=L.get_object(L.get_data(h))
+        # get_object() returns the PARENT's template for inherited components; writing to it re-skins every thug.
+        # get_object_for_blueprint() returns this blueprint's own override copy.
+        o=L.get_object_for_blueprint(L.get_data(h),bp)
         if not o: continue
         n=o.get_name()
         if n.startswith('CharacterMesh0'): o.set_skeletal_mesh_asset(unreal.load_asset(a['SKM_MH_%s_BodyMesh'%mh])); meshh=h
